@@ -9,3 +9,60 @@
 a {
     text-decoration: none;
 }
+
+html,
+body {
+    width: 100vw;
+    height: 500vh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    font-size: 25px;
+}
+
+nav,
+footer {
+    position: fixed;
+    width: 100%;
+    padding: 1.5rem;
+    color: #fff;
+    mix-blend-mode: difference;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+footer {
+    bottom: 0;
+}
+
+.slider {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #fff;
+    z-index: 1;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    transform-origin: center;
+}
+
+.slide-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
